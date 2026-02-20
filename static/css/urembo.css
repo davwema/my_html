@@ -1,0 +1,39 @@
+ol{
+    color: aqua;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: x-large;
+
+}
+table{
+    width:65% ;
+    border-collapse: collapse;
+    margin-left: auto;
+   margin-right: auto;
+    
+}
+th ,td{
+
+    border: 2px solid black;
+    padding: 10px;
+    align-items: center;
+}
+tr{
+    color:black;
+    text-align: center;
+
+
+}
+
+h2{
+    text-decoration: underline;
+    text-align: center;
+    text-shadow: 0cap;
+    text-decoration-style: wavy;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+   
+}
+

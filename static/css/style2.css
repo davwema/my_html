@@ -1,0 +1,36 @@
+.fruits{
+    color: yellow;
+    border: 2px solid black;
+    background-color: brown;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.football{
+        color: rgb(0, 255, 200);
+    border: 2px solid black;
+    background-color: rgb(165, 108, 42);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+#computer{
+        color: blueviolet;
+    border: 2px solid black;
+    background-color: aquamarine;
+    padding:15px ;
+    margin: 15px;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', seri;
+}
+
+img{
+    width: 150px;
+    height: 150px;
+}
